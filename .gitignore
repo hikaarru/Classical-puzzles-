@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+bin/
+obj/
+*.o
+*.out
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+
+# Compiled source
+*.class
